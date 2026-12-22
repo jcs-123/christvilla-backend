@@ -63,7 +63,7 @@ app.use('/api/admin', require('./routes/adminRoutes'));
 app.use(notFound);
 app.use(errorHandler);
 
-const PORT = process.env.PORT || 5001;
+const PORT = process.env.PORT || 4025;
 const server = app.listen(PORT, () => {
   console.log(
     `[Christ Villa Backend] Server running in ${
